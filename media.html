@@ -4,101 +4,119 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Media &amp; Interests | Nebiyu Eyob</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>My Media &amp; Interests</h1>
-        <p>The music I enjoy, the videos I watch, and the things I love learning.</p>
-        <nav aria-label="Main Navigation">
-            <p>
-                <a href="index.html">Home</a> |
-                <a href="about.html">About Me</a> |
-                <a href="skills.html">Skills &amp; Education</a> |
-                <a href="projects.html">Projects &amp; Achievements</a> |
-                <a href="media.html">My Media &amp; Interests</a> |
-                <a href="contact.html">Contact Me</a>
-            </p>
-        </nav>
+    <header id="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">NE<span>.</span></a>
+            <nav id="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="skills.html">Skills &amp; Education</a></li>
+                    <li><a href="projects.html">Projects &amp; Achievements</a></li>
+                    <li><a href="media.html" class="active">My Media &amp; Interests</a></li>
+                    <li><a href="contact.html">Contact Me</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <hr>
-
     <main>
-        <section>
-            <h2>My Favourite Music</h2>
-            <p>Music helps me relax, focus while coding, and enjoy my free time.</p>
-            <audio controls>
-                <source src="media/audio.mp3" type="audio/mpeg">
-                Your browser does not support the HTML5 audio element.
-            </audio>
+        <section class="page-intro">
+            <span class="kicker">Media &amp; Curiosities</span>
+            <h1>My Media &amp; Interests</h1>
+            <p>The music I enjoy, the videos I watch, and the topics I love exploring.</p>
         </section>
 
-        <section>
-            <h2>My Favourite Videos</h2>
-            <figure>
-                <video width="480" height="270" controls>
-                    <source src="media/video.mp4" type="video/mp4">
-                    Your browser does not support the HTML5 video element.
-                </video>
-                <figcaption>A Video from My Collection</figcaption>
-            </figure>
+        <section class="section-block media-grid">
+            <div class="card media-card">
+                <span class="kicker">Audio</span>
+                <h2>My Favourite Music</h2>
+                <p>Music helps me relax, stay focused while coding, and enjoy my free time.</p>
+                <audio controls>
+                    <source src="media/audio.mp3" type="audio/mpeg">
+                    Your browser does not support the HTML5 audio element.
+                </audio>
+            </div>
+
+            <div class="card media-card">
+                <span class="kicker">Local Video</span>
+                <h2>My Favourite Videos</h2>
+                <figure>
+                    <video controls>
+                        <source src="media/video.mp4" type="video/mp4">
+                        Your browser does not support the HTML5 video element.
+                    </video>
+                    <figcaption>A Video from My Collection</figcaption>
+                </figure>
+            </div>
         </section>
 
-        <section>
-            <h2>Learn &amp; Watch on YouTube</h2>
-            <p>I use online videos to learn new software engineering skills, explore UI/UX design, and watch football highlights.</p>
-            <!-- Replace YOUR_YOUTUBE_VIDEO_ID with the ID from your YouTube link -->
-            <iframe 
-                width="560" 
-                height="315" 
-                src="https://www.youtube.com/embed/YOUR_YOUTUBE_VIDEO_ID" 
-                title="YouTube video player" 
-                frameborder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                allowfullscreen>
-            </iframe>
+        <section class="section-block split-grid">
+            <div>
+                <span class="kicker">Online Learning</span>
+                <h2>Learn &amp; Watch on YouTube</h2>
+                <p>I use online videos to learn new software engineering skills, explore UI/UX design systems, and watch football highlights.</p>
+            </div>
+            <div>
+                <!-- Replace YOUR_YOUTUBE_VIDEO_ID with your YouTube video ID -->
+                <div class="video-embed-wrapper">
+                    <iframe 
+                        src="https://www.youtube.com/embed/YOUR_YOUTUBE_VIDEO_ID" 
+                        title="YouTube video player" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
         </section>
 
-        <section>
+        <section class="section-block">
+            <span class="kicker">Curiosities</span>
             <h2>Topics I Enjoy Exploring</h2>
-            <ul>
-                <li>Technology
-                    <ul>
+            <div class="topics-grid">
+                <div class="card">
+                    <h3>Technology</h3>
+                    <ul class="styled-list">
                         <li>Web development &amp; UI/UX Design</li>
                         <li>Software engineering &amp; AI models</li>
                     </ul>
-                </li>
-                <li>Personal development
-                    <ul>
+                </div>
+                <div class="card">
+                    <h3>Personal Development</h3>
+                    <ul class="styled-list">
                         <li>Communication</li>
-                        <li>Leadership</li>
+                        <li>Leadership &amp; Teamwork</li>
                     </ul>
-                </li>
-                <li>Other interests
-                    <ul>
+                </div>
+                <div class="card">
+                    <h3>Other Interests</h3>
+                    <ul class="styled-list">
                         <li>European Football (Arsenal FC)</li>
                         <li>Typography, Color Theory &amp; Digital Design</li>
                     </ul>
-                </li>
-            </ul>
+                </div>
+            </div>
         </section>
 
-        <section>
+        <section class="section-block">
+            <span class="kicker">Bookmarks</span>
             <h2>Useful Learning Resources</h2>
-            <p>These websites help me explore web technologies:</p>
-            <ul>
-                <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN HTML Guide</a></li>
-                <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools HTML Tutorial</a></li>
-                <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <ul class="social-links-grid">
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">Visit MDN HTML Guide &rarr;</a></li>
+                <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">Visit W3Schools Tutorial &rarr;</a></li>
+                <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">Visit YouTube &rarr;</a></li>
             </ul>
         </section>
     </main>
 
-    <hr>
-
-    <footer>
-        <p>&copy; <time datetime="2026">2026</time> Nebiyu Eyob. Personal website.</p>
-        <p>Stay curious. Keep learning.</p>
+    <footer id="site-footer">
+        <div class="footer-container">
+            <p>&copy; <time datetime="2026">2026</time> Nebiyu Eyob. Personal website.</p>
+            <p><a href="contact.html">Contact Me</a></p>
+        </div>
     </footer>
 </body>
 </html>

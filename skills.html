@@ -4,298 +4,187 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skills &amp; Education | Nebiyu Eyob</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>My Skills &amp; Education</h1>
-        <p>What I have learned and what I am learning next.</p>
-        <nav aria-label="Main Navigation">
-            <p>
-                <a href="index.html">Home</a> |
-                <a href="about.html">About Me</a> |
-                <a href="skills.html">Skills &amp; Education</a> |
-                <a href="projects.html">Projects &amp; Achievements</a> |
-                <a href="media.html">My Media &amp; Interests</a> |
-                <a href="contact.html">Contact Me</a>
-            </p>
-        </nav>
+    <header id="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">NE<span>.</span></a>
+            <nav id="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="skills.html" class="active">Skills &amp; Education</a></li>
+                    <li><a href="projects.html">Projects &amp; Achievements</a></li>
+                    <li><a href="media.html">My Media &amp; Interests</a></li>
+                    <li><a href="contact.html">Contact Me</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <hr>
-
     <main>
-        <section>
-            <h2>My Education</h2>
-            <table border="1" cellpadding="8" cellspacing="0">
-                <caption>My Educational Background</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Period</th>
-                        <th scope="col">Institution</th>
-                        <th scope="col">Qualification</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>2024&ndash;Present</td>
-                        <td>Addis Ababa Science and Technology University (<abbr title="Addis Ababa Science and Technology University">AASTU</abbr>)</td>
-                        <td>Undergraduate Student in Software Engineering</td>
-                    </tr>
-                    <tr>
-                        <td>Secondary Education</td>
-                        <td>Comboni Senior and Secondary School</td>
-                        <td>Secondary School Certificate</td>
-                    </tr>
-                </tbody>
-            </table>
+        <section class="page-intro">
+            <span class="kicker">Capabilities &amp; Background</span>
+            <h1>My Skills &amp; Education</h1>
+            <p>What I have learned, my academic foundation, and what I am building next.</p>
+            <div class="skill-ribbon">
+                <span>HTML5 &amp; CSS3</span>
+                <span>UI/UX Design</span>
+                <span>C++ &amp; Java OOP</span>
+                <span>Git &amp; GitHub</span>
+                <span>Networking</span>
+            </div>
         </section>
 
-        <section>
-            <h2>My Technical Skills</h2>
-            <table border="1" cellpadding="8" cellspacing="0">
-                <caption>Skills I Am Developing</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Skill</th>
-                        <th scope="col">Current Level</th>
-                        <th scope="col">Learning Status</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>HTML5 &amp; Web Structure</td>
-                        <td>Intermediate</td>
-                        <td>Practising</td>
-                    </tr>
-                    <tr>
-                        <td>UI/UX &amp; Web Design (Framer)</td>
-                        <td>Intermediate</td>
-                        <td>Practising</td>
-                    </tr>
-                    <tr>
-                        <td>C++ &amp; Java (OOP)</td>
-                        <td>Intermediate</td>
-                        <td>Improving</td>
-                    </tr>
-                    <tr>
-                        <td>Git &amp; GitHub</td>
-                        <td>Intermediate</td>
-                        <td>Practising</td>
-                    </tr>
-                    <tr>
-                        <td>Networking Simulation (eNSP &amp; VirtualBox)</td>
-                        <td>Beginner</td>
-                        <td>Learning</td>
-                    </tr>
-                </tbody>
-            </table>
+        <section class="section-block">
+            <span class="kicker">Education</span>
+            <h2>Where my learning began.</h2>
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <caption>My Educational Background</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Period</th>
+                            <th scope="col">Institution</th>
+                            <th scope="col">Qualification</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2024&ndash;Present</td>
+                            <td>Addis Ababa Science and Technology University (<abbr title="Addis Ababa Science and Technology University">AASTU</abbr>)</td>
+                            <td>Undergraduate Student in Software Engineering</td>
+                        </tr>
+                        <tr>
+                            <td>Secondary Education</td>
+                            <td>Comboni Senior and Secondary School</td>
+                            <td>Secondary School Certificate</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
-        <section>
-            <h2>My Learning Progress</h2>
-            <p>
-                <label for="html-progress">HTML &amp; Web Design learning progress:</label>
-                <progress id="html-progress" value="80" max="100">80%</progress> 80%
-            </p>
-            <p>
-                <label for="comp-confidence">Confidence in Software &amp; Computer Skills:</label>
-                <meter id="comp-confidence" min="0" max="10" value="8">8 out of 10</meter> 8 out of 10
-            </p>
+        <section class="section-block">
+            <span class="kicker">Technical Stack</span>
+            <h2>Skills are built through practice.</h2>
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <caption>Skills I Am Developing</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Skill</th>
+                            <th scope="col">Current Level</th>
+                            <th scope="col">Learning Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>HTML5 &amp; CSS3 Web Structure</td>
+                            <td>Intermediate</td>
+                            <td>Practising</td>
+                        </tr>
+                        <tr>
+                            <td>UI/UX &amp; Web Design (Framer)</td>
+                            <td>Intermediate</td>
+                            <td>Practising</td>
+                        </tr>
+                        <tr>
+                            <td>C++ &amp; Java (OOP)</td>
+                            <td>Intermediate</td>
+                            <td>Improving</td>
+                        </tr>
+                        <tr>
+                            <td>Git &amp; GitHub</td>
+                            <td>Intermediate</td>
+                            <td>Practising</td>
+                        </tr>
+                        <tr>
+                            <td>Networking Simulation (eNSP &amp; VirtualBox)</td>
+                            <td>Beginner</td>
+                            <td>Learning</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
-        <section>
-            <h2>What I Am Learning</h2>
-            <dl>
-                <dt><strong>HTML5</strong></dt>
-                <dd>The semantic markup language I use to structure accessible web pages.</dd>
-                <dt><strong>Object-Oriented Programming (Java &amp; C++)</strong></dt>
-                <dd>Designing modular software systems, handling file serialization, and managing memory.</dd>
-                <dt><strong>UI/UX Layout &amp; Typography</strong></dt>
-                <dd>Crafting clean agency-grade interfaces using modern typography and cohesive color palettes.</dd>
+        <section class="section-block">
+            <span class="kicker">Self-Assessment</span>
+            <h2>Every step counts.</h2>
+            <div class="progress-grid">
+                <div class="card progress-card">
+                    <label for="html-progress">
+                        <span>HTML &amp; CSS Web Design Progress</span>
+                        <span>80%</span>
+                    </label>
+                    <progress id="html-progress" value="80" max="100">80%</progress>
+                </div>
+                <div class="card progress-card">
+                    <label for="comp-confidence">
+                        <span>Confidence in Software &amp; Computer Skills</span>
+                        <span>8 / 10</span>
+                    </label>
+                    <meter id="comp-confidence" min="0" max="10" value="8">8 out of 10</meter>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <span class="kicker">Core Concepts</span>
+            <h2>Understanding what I learn.</h2>
+            <dl class="definition-grid">
+                <div class="card">
+                    <dt><strong>HTML5 &amp; CSS3</strong></dt>
+                    <dd>The semantic markup and styling languages I use to structure and design responsive web pages.</dd>
+                </div>
+                <div class="card">
+                    <dt><strong>Object-Oriented Programming</strong></dt>
+                    <dd>Designing modular software systems in Java and C++, handling file serialization, and managing memory.</dd>
+                </div>
+                <div class="card">
+                    <dt><strong>UI/UX Layout &amp; Typography</strong></dt>
+                    <dd>Crafting clean agency-grade interfaces using modern typography and cohesive color palettes.</dd>
+                </div>
             </dl>
         </section>
 
-        <section>
-            <h2>My Learning Plan</h2>
-            <details>
-                <summary>What am I learning this month?</summary>
-                <p>Mastering semantic HTML5, strengthening Java Object-Oriented Programming concepts, and collaborating on team GitHub repositories at AASTU.</p>
-            </details>
-            <details>
-                <summary>What do I want to learn next?</summary>
-                <p>Advanced CSS3 layouts, interactive JavaScript, and full-stack web application architecture.</p>
-            </details>
-            <details>
-                <summary>How will I improve my skills?</summary>
-                <p>By building real-world campus portals, designing agency layouts, and practicing daily coding challenges.</p>
-            </details>
+        <section class="section-block">
+            <span class="kicker">Roadmap</span>
+            <h2>Learning with direction.</h2>
+            <div class="accordion-group">
+                <details>
+                    <summary>What am I learning this month?</summary>
+                    <p>Mastering semantic HTML5, responsive CSS3 layouts (Flexbox &amp; Grid), Java Object-Oriented Programming, and collaborating on team GitHub repositories at AASTU.</p>
+                </details>
+                <details>
+                    <summary>What do I want to learn next?</summary>
+                    <p>Interactive JavaScript, backend APIs, and full-stack web application architecture.</p>
+                </details>
+                <details>
+                    <summary>How will I improve my skills?</summary>
+                    <p>By building real-world campus portals, designing agency layouts, and practicing daily coding challenges.</p>
+                </details>
+            </div>
         </section>
 
-        <section>
-            <h2>Useful Learning Resources</h2>
-            <ul>
-                <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN HTML Documentation</a></li>
-                <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools HTML Tutorial</a></li>
-                <li><a href="https://dev.to/" target="_blank" rel="noopener noreferrer">DEV Community</a></li>
+        <section class="section-block">
+            <span class="kicker">References</span>
+            <h2>Knowledge is everywhere.</h2>
+            <ul class="social-links-grid">
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN HTML Documentation &rarr;</a></li>
+                <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools HTML Tutorial &rarr;</a></li>
+                <li><a href="https://dev.to/" target="_blank" rel="noopener noreferrer">DEV Community &rarr;</a></li>
             </ul>
         </section>
     </main>
 
-    <hr>
-
-    <footer>
-        <p>&copy; <time datetime="2026">2026</time> Nebiyu Eyob. Personal website.</p>
-        <p><a href="index.html">Return to Home</a> | <a href="contact.html">Contact Me</a></p>
-    </footer>
-</body>
-</html><!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Skills &amp; Education | Nebiyu Eyob</title>
-</head>
-<body>
-    <header>
-        <h1>My Skills &amp; Education</h1>
-        <p>What I have learned and what I am learning next.</p>
-        <nav aria-label="Main Navigation">
-            <p>
-                <a href="index.html">Home</a> |
-                <a href="about.html">About Me</a> |
-                <a href="skills.html">Skills &amp; Education</a> |
-                <a href="projects.html">Projects &amp; Achievements</a> |
-                <a href="media.html">My Media &amp; Interests</a> |
-                <a href="contact.html">Contact Me</a>
-            </p>
-        </nav>
-    </header>
-
-    <hr>
-
-    <main>
-        <section>
-            <h2>My Education</h2>
-            <table border="1" cellpadding="8" cellspacing="0">
-                <caption>My Educational Background</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Period</th>
-                        <th scope="col">Institution</th>
-                        <th scope="col">Qualification</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>2024&ndash;Present</td>
-                        <td>Addis Ababa Science and Technology University (<abbr title="Addis Ababa Science and Technology University">AASTU</abbr>)</td>
-                        <td>Undergraduate Student in Software Engineering</td>
-                    </tr>
-                    <tr>
-                        <td>Secondary Education</td>
-                        <td>Comboni Senior and Secondary School</td>
-                        <td>Secondary School Certificate</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-
-        <section>
-            <h2>My Technical Skills</h2>
-            <table border="1" cellpadding="8" cellspacing="0">
-                <caption>Skills I Am Developing</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Skill</th>
-                        <th scope="col">Current Level</th>
-                        <th scope="col">Learning Status</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>HTML5 &amp; Web Structure</td>
-                        <td>Intermediate</td>
-                        <td>Practising</td>
-                    </tr>
-                    <tr>
-                        <td>UI/UX &amp; Web Design</td>
-                        <td>Intermediate</td>
-                        <td>Practising</td>
-                    </tr>
-                    <tr>
-                        <td>C++ &amp; Java (OOP)</td>
-                        <td>Intermediate</td>
-                        <td>Improving</td>
-                    </tr>
-                    <tr>
-                        <td>Git &amp; GitHub</td>
-                        <td>Intermediate</td>
-                        <td>Practising</td>
-                    </tr>
-                    <tr>
-                        <td>Networking Simulation (eNSP &amp; VirtualBox)</td>
-                        <td>Beginner</td>
-                        <td>Learning</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-
-        <section>
-            <h2>My Learning Progress</h2>
-            <p>
-                <label for="html-progress">HTML &amp; Web Design learning progress:</label>
-                <progress id="html-progress" value="80" max="100">80%</progress> 80%
-            </p>
-            <p>
-                <label for="comp-confidence">Confidence in Software &amp; Computer Skills:</label>
-                <meter id="comp-confidence" min="0" max="10" value="8">8 out of 10</meter> 8 out of 10
-            </p>
-        </section>
-
-        <section>
-            <h2>What I Am Learning</h2>
-            <dl>
-                <dt><strong>HTML5</strong></dt>
-                <dd>The semantic markup language I use to structure accessible web pages.</dd>
-                <dt><strong>Object-Oriented Programming (Java &amp; C++)</strong></dt>
-                <dd>Designing modular software systems, handling file serialization, and managing memory.</dd>
-                <dt><strong>UI/UX Layout &amp; Typography</strong></dt>
-                <dd>Crafting clean agency-grade interfaces using modern typography and cohesive color palettes.</dd>
-            </dl>
-        </section>
-
-        <section>
-            <h2>My Learning Plan</h2>
-            <details>
-                <summary>What am I learning this month?</summary>
-                <p>Mastering semantic HTML5, strengthening Java Object-Oriented Programming concepts, and collaborating on team GitHub repositories at AASTU.</p>
-            </details>
-            <details>
-                <summary>What do I want to learn next?</summary>
-                <p>Advanced CSS3 layouts, interactive JavaScript, and full-stack web application architecture.</p>
-            </details>
-            <details>
-                <summary>How will I improve my skills?</summary>
-                <p>By building real-world campus portals, designing agency layouts, and practicing daily coding challenges.</p>
-            </details>
-        </section>
-
-        <section>
-            <h2>Useful Learning Resources</h2>
-            <ul>
-                <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN HTML Documentation</a></li>
-                <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools HTML Tutorial</a></li>
-                <li><a href="https://dev.to/" target="_blank" rel="noopener noreferrer">DEV Community</a></li>
-            </ul>
-        </section>
-    </main>
-
-    <hr>
-
-    <footer>
-        <p>&copy; <time datetime="2026">2026</time> Nebiyu Eyob. Personal website.</p>
-        <p><a href="index.html">Return to Home</a> | <a href="contact.html">Contact Me</a></p>
+    <footer id="site-footer">
+        <div class="footer-container">
+            <p>&copy; <time datetime="2026">2026</time> Nebiyu Eyob. Personal website.</p>
+            <p><a href="index.html">Return to Home</a> | <a href="contact.html">Contact Me</a></p>
+        </div>
     </footer>
 </body>
 </html>

@@ -4,45 +4,90 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home | Nebiyu Eyob</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Welcome to My World!</h1>
-        <p>Hello, I'm <strong>Nebiyu Eyob</strong>.</p>
-        <p>Software Engineering Student | Prompt Engineer | AI Enthusiast | Lifelong Learner</p>
-        <figure>
-            <img src="images/profile.jpg" alt="Portrait of Nebiyu Eyob" width="140" height="140">
-            <figcaption>Nebiyu Eyob - Software Engineering Student at <abbr title="Addis Ababa Science and Technology University">AASTU</abbr></figcaption>
-        </figure>
-        <p>I am passionate about building modern software, designing clean web interfaces, and developing skills that make a real impact.</p>
-        
-        <nav aria-label="Main Navigation">
-            <h2>Explore My Website</h2>
-            <p>
-                <a href="index.html">Home</a> |
-                <a href="about.html">About Me</a> |
-                <a href="skills.html">Skills &amp; Education</a> |
-                <a href="projects.html">Projects &amp; Achievements</a> |
-                <a href="media.html">My Media &amp; Interests</a> |
-                <a href="contact.html">Contact Me</a>
-            </p>
-        </nav>
+    <header id="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">NE<span>.</span></a>
+            <nav id="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="skills.html">Skills &amp; Education</a></li>
+                    <li><a href="projects.html">Projects &amp; Achievements</a></li>
+                    <li><a href="media.html">My Media &amp; Interests</a></li>
+                    <li><a href="contact.html">Contact Me</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <hr>
-
     <main>
-        <section>
-            <h2>A Little About Me</h2>
-            <p>I am someone who believes in continuous improvement, blending software engineering logic with creative web design. I enjoy exploring modern tech, building practical systems, and working toward my personal and professional goals.</p>
-            <p><a href="about.html">Discover my story.</a></p>
+        <section id="hero-section">
+            <div>
+                <span class="kicker">Software Engineering Student / UI/UX Designer / Lifelong Learner</span>
+                <h1>Welcome to my world.</h1>
+                <p class="hero-lead">Hello, I'm <strong>Nebiyu Eyob</strong>. I enjoy building modern software, designing clean web interfaces, and developing skills that make a real impact.</p>
+                <div class="btn-group">
+                    <a href="about.html" class="btn btn-primary">Discover My Story</a>
+                    <a href="projects.html" class="btn btn-outline">Explore My Work</a>
+                </div>
+            </div>
+
+            <figure class="profile-frame">
+                <img src="images/profile.jpg" alt="Portrait of Nebiyu Eyob">
+                <figcaption>A Little About Me &mdash; Nebiyu Eyob</figcaption>
+            </figure>
         </section>
 
-        <section>
-            <h2>What I'm Working Toward</h2>
-            <ul>
-                <li>Developing full-stack software engineering skills</li>
-                <li>Building useful campus and agency projects</li>
-                <li>Growing personally, spiritually, and professionally</li>
+        <section class="section-block split-grid">
+            <div>
+                <span class="kicker">About Me</span>
+                <h2>A journey of continuous growth.</h2>
+            </div>
+            <div>
+                <p>I am someone who believes in continuous improvement, blending software engineering logic with creative web design. I enjoy exploring modern technology, building practical systems, and working toward my personal and professional goals.</p>
+                <blockquote class="motto-quote">
+                    "God Is Good"
+                </blockquote>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <span class="kicker">Focus Areas</span>
+            <h2>What I'm working toward.</h2>
+            <ul class="numbered-grid">
+                <li>
+                    <span class="step-num">01</span>
+                    Developing full-stack software engineering and UI/UX design skills
+                </li>
+                <li>
+                    <span class="step-num">02</span>
+                    Building useful campus and agency web projects
+                </li>
+                <li>
+                    <span class="step-num">03</span>
+                    Growing personally, spiritually, and professionally
+                </li>
             </ul>
-            <p><a href="skills.html">Explore my skills</a>
+            <p><a href="skills.html">Explore my skills &rarr;</a></p>
+        </section>
+
+        <section class="cta-banner">
+            <div>
+                <h2>Ideas become real through action.</h2>
+                <p>Visit my projects section to see what I have built and learned so far.</p>
+            </div>
+            <a href="projects.html" class="btn btn-primary">Explore My Projects</a>
+        </section>
+    </main>
+
+    <footer id="site-footer">
+        <div class="footer-container">
+            <p>&copy; <time datetime="2026">2026</time> Nebiyu Eyob. Personal website.</p>
+            <p><a href="contact.html">Get in touch</a></p>
+        </div>
+    </footer>
+</body>
+</html>
